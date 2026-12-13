@@ -1,15 +1,28 @@
-# Juventudes MIRA Cali - Plataforma de Caracterización
+# Juventudes MIRA Cali – Plataforma de Caracterización y Gestión Territorial
 
-Aplicación web moderna y responsiva para la recolección, administración y análisis de datos de jóvenes en Cali (14-28 años).
+Es una aplicación web optimizada para móviles que usamos para registrar, caracterizar y movilizar a las juventudes en Cali en tiempo real, reemplazando las planillas físicas por un sistema ágil, seguro y con respaldo legal.
 
-## Stack Tecnológico
-- **Frontend**: React + Vite, TypeScript, TailwindCSS
-- **Componentes**: Shadcn/UI, Lucide React
-- **Animaciones**: Framer Motion (motion/react)
-- **Formularios**: React Hook Form + Zod
-- **Base de Datos**: Supabase (Auth, PostgreSQL, Realtime)
-- **Gráficas**: Recharts
-- **Exportaciones**: SheetJS (XLSX), jsPDF
+🌐 **En producción:** [miravecaliesdetodos.pages.dev](https://miravecaliesdetodos.pages.dev/)
+
+<p align="center">
+  <img src="docs/inicio.jpg" alt="Pantalla de inicio de la plataforma en un celular" width="320">
+</p>
+
+## ¿Qué permite hacer?
+
+- **Caracterización en campo y eventos:** Registro rápido desde el celular por comuna, barrio, perfil e intereses.
+- **Autorización legal de menores:** Firma digital de padres y acudientes mediante enlace único, con acta descargable.
+- **Certificados verificables:** Emisión y validación pública de certificados con código de radicado y QR.
+- **Admin Portal (Panel Administrativo):** Acceso privado con control de roles para visualizar métricas por comuna, gestionar registros y autorizaciones, emitir certificados y lanzar campañas de difusión por WhatsApp.
+
+## Stack Tecnológico e Infraestructura
+
+- **Frontend:** React, TypeScript, Vite y Tailwind CSS, desplegado en el edge mediante **Cloudflare Pages** (alta velocidad y disponibilidad global).
+- **Backend y Datos:** Supabase (PostgreSQL, autenticación de administradores y seguridad a nivel de base de datos).
+
+## Capa de Inteligencia Artificial (Privada)
+
+En paralelo y sobre una arquitectura desacoplada en **Cloudflare Workers**, contamos con agentes de Inteligencia Artificial especializados en Cali que analizan datos territoriales y dinámicas de toda la ciudad. Por el momento, estos agentes operan en un entorno estrictamente privado y confidencial.
 
 ## Configuración
 1. Copia `.env.example` a `.env`.
